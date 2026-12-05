@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅拍长图与朋友圈九宫格"
+  short_description: "选片、自然修图、持续增删与合影置底，精确居中封面并验证九宫格裁切效果"
+  default_prompt: "使用 $travel-photo-longgrids 整理这批旅行照片，按行程调色排版，并检查长图中心封面能否拼成九宫格。"

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Center crop of a long image</title><desc id="desc">Two schematic long images. A top cover misses the center thumbnail. A centered cover appears in it.</desc>
+<rect width="1000" height="590" rx="20" fill="#f5f2eb"/>
+<g font-family="sans-serif" fill="#273d39"><text x="55" y="52" font-size="27">Long image + square thumbnail</text>
+<text x="110" y="100" font-size="20">Cover at top</text><text x="600" y="100" font-size="20">Cover in the center</text></g>
+<rect x="110" y="120" width="210" height="420" fill="#ced6cf"/><rect x="110" y="120" width="210" height="70" fill="#267a73"/>
+<path d="M110 250h210M110 310h210M110 380h210M110 460h210" stroke="#fff" stroke-width="6"/>
+<rect x="110" y="225" width="210" height="210" fill="none" stroke="#be6d4b" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="355" y="250" width="110" height="110" fill="#ced6cf" stroke="#be6d4b" stroke-width="3"/>
+<path d="M326 330h23" stroke="#be6d4b" stroke-width="3"/><text x="125" y="163" font-family="sans-serif" font-size="20" fill="#fff">COVER</text>
+<rect x="600" y="120" width="210" height="420" fill="#ced6cf"/>
+<path d="M600 170h210M600 490h210" stroke="#fff" stroke-width="6"/>
+<rect x="600" y="210" width="210" height="240" fill="#b5cec5"/><rect x="600" y="225" width="210" height="210" fill="#267a73"/>
+<text x="630" y="338" font-family="sans-serif" font-size="28" fill="#fff">COVER</text>
+<rect x="600" y="225" width="210" height="210" fill="none" stroke="#b4914e" stroke-width="4" stroke-dasharray="10 6"/>
+<rect x="845" y="250" width="110" height="110" fill="#267a73" stroke="#b4914e" stroke-width="3"/><path d="M816 330h23" stroke="#b4914e" stroke-width="3"/>
+<text x="855" y="311" font-family="sans-serif" font-size="18" fill="#fff">COVER</text>
+<text x="55" y="575" font-family="sans-serif" font-size="16" fill="#536660">The center square is preserved. Adding or removing a photo requires recalculation.</text></svg>
